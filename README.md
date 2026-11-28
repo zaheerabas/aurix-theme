@@ -1,5 +1,7 @@
 # Aurix International — WordPress Theme
 
+[![Live](https://img.shields.io/badge/Live-aurixinternational.com-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white)](https://aurixinternational.com) ![Type](https://img.shields.io/badge/Client%20project-555?style=flat-square) [![Built by](https://img.shields.io/badge/Built%20by-Zaheer%20Abbas-0A66C2?style=flat-square&logo=github&logoColor=white)](https://github.com/zaheerabas)
+
 Custom WooCommerce theme for **[Aurix International](https://aurixinternational.com)**, a USA-based supplier of surgical and dental instruments.
 
 The theme covers the shop and the brand pages. It also includes a **unified Inbox**, where every enquiry from the site lands in one place. The Inbox comes with a **mobile app** that has push notifications and staff access controlled by QR code.
@@ -281,3 +283,7 @@ To see the update on a site straight away: **Dashboard → Updates → Check aga
 ---
 
 © Aurix International · Theme by [Zaheer Abbas](https://www.linkedin.com/in/zaheerabbasza/)
+
+---
+
+**Live:** [aurixinternational.com](https://aurixinternational.com) · Developed by [Zaheer Abbas](https://github.com/zaheerabas) for Aurix International · [LinkedIn](https://www.linkedin.com/in/iamzaheerabbas)
